@@ -1,4 +1,4 @@
-<img width="1717" height="862" alt="image" src="https://github.com/user-attachments/assets/439b1287-c07c-49fb-be28-b545c556bed5" />---
+---
 Title: "Практическая работа №13: Введение в систему виджетов Flutter"
 Discipline: "Разработка мобильных приложений"
 Tags: [flutter, widgets, stateless, stateful, lifecycle, build-context, keys, scaffold]
